@@ -1,0 +1,23 @@
+[package]
+name = "starport"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+
+[dependencies]
+bytes = "1.10.1"
+ciborium = "0.2.2"
+crossbeam-channel = "0.5.15"
+crossbeam-queue = "0.3.12"
+getrandom = { version = "0.3.3", features = ["wasm_js"] }
+log = "0.4.28"
+mio = { version = "1.0.4", features = ["net", "os-poll"] }
+nohash-hasher = "0.2.0"
+parking_lot = "0.12.4"
+serde = { version = "1.0.219", features = ["derive"] }
+web-time = "1.1.0"
+
+[dev-dependencies]
+env_logger = "0.11.8"
